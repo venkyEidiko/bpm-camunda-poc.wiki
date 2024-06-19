@@ -50,3 +50,21 @@ Body :
   },
   "businessKey": "1234567"
 }
+>
+Response : 
+{
+    "links": [
+        {
+            "method": "GET",
+            "href": "http://localhost:8080/engine-rest/process-instance/265ae57d-2e05-11ef-a073-00919e9b59fb",
+            "rel": "self"
+        }
+    ],
+    "id": "265ae57d-2e05-11ef-a073-00919e9b59fb",
+    "definitionId": "Loan-Process:2:6c60d3ed-2d60-11ef-bb5a-00919e9b59fb",
+    "businessKey": "1234567",
+    "caseInstanceId": null,
+    "ended": false,
+    "suspended": false,
+    "tenantId": null
+}
