@@ -68,3 +68,24 @@ Response :
     "suspended": false,
     "tenantId": null
 }
+
+## Get UnAssign Tasks API 👍
+URL :  http://localhost:8080/engine-rest/history/task
+>
+Payload : 
+>
+{
+    
+    "unassigned":"true"
+
+}
+>
+## Get All Assign Tasks 👍 
+>
+URL : http://localhost:8080/engine-rest/history/task?taskAssignee=admin
+>
+Header : taskAssignee=assignName
+
+   
+
+
